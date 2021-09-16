@@ -1,1 +1,1 @@
-The purpose of this fork is to allow a collaborative place to annotate the project.
+The purpose of this fork is to allow a collaborative place to annotate and document the project.
