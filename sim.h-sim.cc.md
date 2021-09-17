@@ -9,9 +9,34 @@ The files contain the following data structures (with descriptions):
 * **const size_t INSNS_PER_RTC_TICK** - Instructions per Real Time Clock tick
 * **const size_t CPU_HZ** - CPU clock speed
 # Functions
+Functions are all member functions of the sim_t class, which inherits publicly from htif_t and simif_t
 ## sim_t()
+Argument list:
+* **const char\* isa**
+* **const char\* priv**
+* **const char\* varch**
+* **size_t _nprocs**
+* **bool halted**
+* **bool real_time_clint**
+* **reg_t initrd_start**
+* **reg_t initrd_end**
+* **const char\* bootargs**
+* **reg_t start_pc**
+* **std::vector<std::pair<reg_t, mem_t\*>> mems**
+* **std::vector<std::pair<reg_t, abstract_device_t\*>> plugin_devices**
+* **const std::vector<std::string>& args**
+* **const std::vector<int> hartids**
+* **const debug_module_config_t &dm_config**
+* **const char \*log_path**
+* **bool dtb_enabled**
+* **const char \*dtb_file**
 ## ~sim_t()
+_No arguments_
 ## run()
+_No arguments_
 ## handle_signal()
+_No arguments_
 ## main()
+_No arguments_
 ## interactive()
+_No arguments_
