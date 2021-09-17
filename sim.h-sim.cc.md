@@ -5,9 +5,9 @@ The files contain the following data structures (with descriptions):
 * **bool histogram_enabled** - Enables the PC histogram to be logged and printed by spike
 * **bool debug** - enables debug mode
 * **bool log** - enables saving to a log file
-* **const size_t INTERLEAVE** - Size of memory block
-* **const size_t INSNS_PER_RTC_TICK** - Instructions per Real Time Clock tick
-* **const size_t CPU_HZ** - CPU clock speed
+* **const size_t <span style="color:red">INTERLEAVE</span>** - Size of memory block
+* **const size_t <span style="color:red">INSNS_PER_RTC_TICK</span>** - Instructions per Real Time Clock tick
+* **const size_t <span style="color:red">CPU_HZ</span>** - CPU clock speed
 # Functions
 Functions are all member functions of the sim_t class, which inherits publicly from htif_t and simif_t
 ## sim_t()
