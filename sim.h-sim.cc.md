@@ -12,10 +12,10 @@ The files contain the following data structures (with descriptions):
 Functions are all member functions of the sim_t class, which inherits publicly from htif_t and simif_t
 ## sim_t()
 Argument list:
-* **const char\* isa**
-* **const char\* priv**
-* **const char\* varch**
-* **size_t _nprocs**
+* **const char\* isa** - string specifying the Instruction Set Architecture
+* **const char\* priv** - string specifying the privileges
+* **const char\* varch** - string specifying the Virtual Architecture
+* **size_t _nprocs** - number of processors
 * **bool halted**
 * **bool real_time_clint**
 * **reg_t initrd_start**
@@ -32,10 +32,19 @@ Argument list:
 * **const char \*dtb_file**
 ## ~sim_t()
 _No arguments_
+
+Deallocates all processors and debug memory port.
 ## run()
 _No arguments_
+
+## step()
+Argument list:
+* **size_t n**
+
 ## handle_signal()
 _No arguments_
+
+Redirects ^C signal to enter debug mode on first press, and exit on second.
 ## main()
 _No arguments_
 ## interactive()
