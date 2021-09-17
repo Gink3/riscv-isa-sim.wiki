@@ -1,7 +1,7 @@
 # Data structures
 The files contain the following data structures (with descriptions):
 * **class sim_t**
-* **vector<processor_t*> procs** - vector of pointers to all instantiated processors
+* **vector<processor_t\*> procs** - vector of pointers to all instantiated processors
 * **bool histogram_enabled** - Enables the PC histogram to be logged and printed by spike
 * **bool debug** - enables debug mode
 * **bool log** - enables saving to a log file
