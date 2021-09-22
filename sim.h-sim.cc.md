@@ -30,6 +30,16 @@ Argument list:
 * **const char \*log_path**
 * **bool dtb_enabled**
 * **const char \*dtb_file**
+
+1. Sets debug outputs to stderr
+2. Adds all necessary devices to the bus
+3. Instantiates procs vector with processor_t objects
+4. Runs make_dtb() - Elaborate later
+5. Adds clint devices to the bus - Elaborate later
+6. Sets per core attributes
+7. Handles pmp -- Elaborate later
+8. Instantiates requested type of memory
+9. Validates number of processors.
 ## ~sim_t()
 _No arguments_
 
@@ -40,6 +50,9 @@ _No arguments_
 ## step()
 Argument list:
 * **size_t n**
+1. Calculates position to step to
+2. Oscillates through all processors in processor vector, and runs step function for each proc
+3. Iterates and keeps going
 
 ## handle_signal()
 _No arguments_
@@ -47,5 +60,10 @@ _No arguments_
 Redirects ^C signal to enter debug mode on first press, and exit on second.
 ## main()
 _No arguments_
+
+1. Loops infinitely until processor is done.
+2. Enters interactive mode if ^C is pressed or debug mode enabled
+3. Calls step function defined above
 ## interactive()
 _No arguments_
+
