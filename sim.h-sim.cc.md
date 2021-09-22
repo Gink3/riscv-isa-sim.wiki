@@ -61,9 +61,12 @@ Redirects ^C signal to enter debug mode on first press, and exit on second.
 ## main()
 _No arguments_
 
-1. Loops infinitely until processor is done.
+1. Loops infinitely until processor is done
 2. Enters interactive mode if ^C is pressed or debug mode enabled
 3. Calls step function defined above
 ## interactive()
 _No arguments_
+_In interactive.cc_
 
+1. Defines a map of function pointers to map interactive commands to necessary functions
+2. Reads in commands and calls functions until interactive is exited with "r" command
